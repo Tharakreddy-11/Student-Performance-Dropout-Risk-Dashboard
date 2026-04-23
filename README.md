@@ -1,4 +1,4 @@
-#  Student Performance Dropout Risk Dashboard
+<img width="1440" height="900" alt="Screenshot 2026-04-23 at 4 48 25 PM" src="https://github.com/user-attachments/assets/f1d9967b-5313-4fc6-bf98-a608b3cea8a6" />#  Student Performance Dropout Risk Dashboard
 
 ## Overview
 The **Student Performance Dropout Risk Dashboard** is a data science project designed to identify students who are at risk of dropping out. By leveraging machine learning techniques, the system analyzes academic performance, attendance, and engagement data to predict dropout probability.
@@ -89,6 +89,12 @@ Results & Insights
 Identifies students with high dropout risk
 Highlights key contributing factors (attendance, performance, engagement)
 Helps institutions take proactive actions
+
+<img width="1440" height="900" alt="Screenshot 2026-04-23 at 4 48 25 PM" src="https://github.com/user-attachments/assets/cd4df792-beea-4a74-ab7e-533262fb4c91" />
+<img width="1440" height="900" alt="Screenshot 2026-04-23 at 4 48 41 PM" src="https://github.com/user-attachments/assets/c1bb71ed-69d2-4af1-b0b5-f149828b02c6" />
+<img width="1440" height="900" alt="Screenshot 2026-04-23 at 4 48 32 PM" src="https://github.com/user-attachments/assets/399ddefc-a350-4bd5-b94a-b8e2531eb70e" />
+
+
 
 Future Improvements
 
